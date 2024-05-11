@@ -1,0 +1,1 @@
+![Pasted image 20240410113718](https://github.com/ASHDEX/CISSP/assets/43585961/5c8fa525-3964-4a37-8014-a77413d7d111)
